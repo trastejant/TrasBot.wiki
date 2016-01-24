@@ -1,4 +1,4 @@
-# TrastBot
+# TrasBot
 ## El robot transformista
 
 ![TrasBot](http://www.trastejant.es/trasbot/img/IMG_6186.JPG)
